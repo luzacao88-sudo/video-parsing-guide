@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-06 · 一个播放器播遍多平台视频：用短视频去水印 API 统一播放地址（附 B 站示例）](articles/2026-12-06.md)
+- [2026-12-07 · 抖音快手去水印 API 接入答疑：TikTok 直链过期后怎么重新解析恢复播放](articles/2026-12-07.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
