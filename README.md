@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-15 · TikTok 媒体直链过期了怎么办？短视频去水印 API 重新解析恢复播放的问答实录](articles/2026-12-15.md)
+- [2026-12-16 · 微博单条与多条视频，怎么统一成一份可下载清单](articles/2026-12-16.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
