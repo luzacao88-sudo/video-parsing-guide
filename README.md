@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-30 · 一个播放器，三十多个平台的地址：去水印 API 怎么统一收口（以 B 站为例）](articles/2026-12-30.md)
+- [2026-12-31 · 媒体直链过期后如何重新解析并恢复播放：以 TikTok 为例](articles/2026-12-31.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
